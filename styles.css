@@ -1,0 +1,104 @@
+/*
+ * Stylesheet for the Learning Analytics Dashboard (LAD) plugin.
+ *
+ * @package    mod_lad
+ * @copyright  2024 John Mulama <johnmulama001@gmail.com>
+ * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ * @author     John Mulama - Senior Software Engineer (johnmulama001@gmail.com)
+ */
+
+.mod_lad_dashboard {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+}
+
+.mod_lad_controls {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.mod_lad_widgets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.mod_lad_widgets .row {
+    width: 100%; /* Ensure row takes full width */
+    margin-left: -10px; /* Counteract bootstrap row padding */
+    margin-right: -10px; /* Counteract bootstrap row padding */
+}
+
+.mod_lad_widgets .col-md-6 {
+    padding-left: 10px; /* Match row padding */
+    padding-right: 10px; /* Match row padding */
+}
+
+.lad_widget {
+    background-color: var(--widget-bg);
+    border: 1px solid var(--border-color-light);
+    border-radius: var(--border-radius-sm);
+    padding: 15px;
+    margin-bottom: 20px; /* Space between widgets */
+    box-shadow: var(--shadow-sm);
+    height: 100%; /* Ensure consistent height within columns */
+}
+
+.lad_widget.drag-over {
+    border: 2px dashed var(--primary);
+    background-color: var(--primary-100);
+}
+
+.lad_widget h3 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: var(--heading-color);
+    font-size: 1.25rem;
+    border-bottom: 1px solid var(--border-color-lighter);
+    padding-bottom: 10px;
+}
+
+.lad_widget_content {
+    min-height: 100px; /* To give some visual space for placeholders */
+    background-color: var(--body-bg);
+    border: 1px dashed var(--border-color-lighter);
+    border-radius: var(--border-radius-sm);
+    padding: 10px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+}
+
+#lad_alerts_area {
+    background-color: var(--red-100);
+    border-color: var(--red-200);
+    color: var(--red-700);
+}
+
+.lad_site_overview {
+    padding: 20px;
+    text-align: center;
+}
+
+.mod_lad_dashboard .btn:hover {
+    opacity: 0.9;
+}
+
+/* Responsive adjustments */
+@media (max-width: 767.98px) {
+    .mod_lad_widgets .row > div {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+    .mod_lad_controls {
+        justify-content: center;
+    }
+}
